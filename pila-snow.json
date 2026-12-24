@@ -1,8 +1,8 @@
 {
   "source": "https://pila.it/tempo-reale/bollettino-neve/",
   "status": "ok",
-  "checked_utc": "2026-12-24T16:49:10.907249+00:00",
-  "last_success_utc": "2026-12-24T16:49:10.907249+00:00",
+  "checked_utc": "2026-12-24T22:10:24.500357+00:00",
+  "last_success_utc": "2026-12-24T22:10:24.500357+00:00",
   "published_local": "2026-12-24T13:20:00+01:00",
   "locations": {
     "couis2": {
