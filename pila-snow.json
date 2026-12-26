@@ -1,7 +1,7 @@
 {
   "source": "https://pila.it/tempo-reale/bollettino-neve/",
-  "status": "ok",
-  "checked_utc": "2026-12-25T22:10:03.081019+00:00",
+  "status": "error",
+  "checked_utc": "2026-12-26T15:52:42.662911+00:00",
   "last_success_utc": "2026-12-25T22:10:03.081019+00:00",
   "published_local": "2026-12-25T08:00:00+01:00",
   "locations": {
